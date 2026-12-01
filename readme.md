@@ -48,3 +48,7 @@ You can change all of these in NVDA's Input gestures dialog, in the **Keep Awake
 * Random wait between a minimum and maximum, a choice of keys, a time limit, and the NVDA+Shift+K command.
 * Key presses are sent with NVDA's own KeyboardInputGesture.send(). No direct Windows API calls.
 * Works with 32-bit and 64-bit NVDA, from version 2024.1.
+
+## For developers
+
+Run `python build.py` to build `dist/keepAwake-<version>.nvda-addon`. To publish a release, raise `version` in `addon/manifest.ini`, update `.github/release-notes.md`, then push a matching tag, for example `git tag v1.0.1 && git push origin v1.0.1`. GitHub Actions builds the add-on and attaches it to the release.

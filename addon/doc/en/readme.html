@@ -52,5 +52,7 @@
 </li><li>Key presses are sent with NVDA's own KeyboardInputGesture.send(). No direct Windows API calls.
 </li><li>Works with 32-bit and 64-bit NVDA, from version 2024.1.
 </li></ul>
+<h2>For developers</h2>
+<p>Run <code>python build.py</code> to build <code>dist/keepAwake-&lt;version&gt;.nvda-addon</code>. To publish a release, raise <code>version</code> in <code>addon/manifest.ini</code>, update <code>.github/release-notes.md</code>, then push a matching tag, for example <code>git tag v1.0.1 &amp;&amp; git push origin v1.0.1</code>. GitHub Actions builds the add-on and attaches it to the release.</p>
 </body>
 </html>
