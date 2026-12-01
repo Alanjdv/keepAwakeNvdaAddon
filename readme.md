@@ -51,4 +51,4 @@ You can change all of these in NVDA's Input gestures dialog, in the **Keep Awake
 
 ## For developers
 
-Run `python build.py` to build `dist/keepAwake-<version>.nvda-addon`. To publish a release, raise `version` in `addon/manifest.ini`, update `.github/release-notes.md`, then push a matching tag, for example `git tag v1.0.1 && git push origin v1.0.1`. GitHub Actions builds the add-on and attaches it to the release.
+Run `python build.py` to build `dist/keepAwake-<version>.nvda-addon`. To publish a release, raise `version` in `addon/manifest.ini`, update `.github/release-notes.md`, then either push a matching tag (for example `git tag v1.0.1 && git push origin v1.0.1`) or open the Actions tab, choose "Build and release add-on" and press "Run workflow". GitHub Actions builds the add-on, creates the tag `v<version>` and attaches the add-on to the release.
