@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Keep Awake for NVDA</title>
+</head>
+<body>
+<h1>Keep Awake for NVDA</h1>
+<p>Keep Awake stops your computer from going to sleep, locking the screen, or showing you as "away" in apps like Teams or Slack. While it is on, it sends a harmless key press after a random wait, using NVDA's own key sending. Windows counts that key press as activity, so it does not go idle.</p>
+<h2>Quick start</h2>
+<ul>
+<li>Press <strong>NVDA+Shift+K</strong> to turn Keep Awake on. You hear a high beep and "Keep Awake on".
+</li><li>Press <strong>NVDA+Shift+K</strong> again to turn it off. You hear a low beep and "Keep Awake off".
+</li><li>If you set a duration, Keep Awake turns itself off when the time runs out and tells you.
+</li></ul>
+<h2>Settings</h2>
+<p>Open the NVDA menu, then Preferences, Settings, and choose the <strong>Keep Awake</strong> category.</p>
+<ul>
+<li><strong>Minimum</strong> and <strong>Maximum, in seconds</strong>: before each key press, Keep Awake waits a random time between these two values. The default is 50 to 110 seconds. A random wait looks more natural than a fixed one, and stays well under the shortest Windows and Teams idle timeouts. The minimum can never be higher than the maximum.
+</li><li><strong>Key to send</strong>: the key that is pressed. Choose from:
+<ul>
+<li><strong>F15</strong> (recommended). No normal keyboard has it, so programs ignore it, but Windows still counts it as activity.
+</li><li>F13, F14 or F16, if a program reacts to F15.
+</li><li>Shift or Control.
+</li><li>Scroll Lock, pressed twice, so its on or off state stays the same.
+</li></ul>
+</li><li><strong>Duration in minutes</strong>: how long Keep Awake stays on after you turn it on. 0 means it stays on until you turn it off. The maximum is 1440 minutes, which is 24 hours.
+</li><li><strong>Beep each time a key is sent</strong>: plays a short, quiet beep, so you can check that it is working.
+</li><li><strong>Turn on automatically when NVDA starts</strong>.
+</li></ul>
+<p>If you change settings while Keep Awake is on, they take effect right away. A new duration counts from when you turned Keep Awake on.</p>
+<h2>Commands</h2>
+<p>You can change all of these in NVDA's Input gestures dialog, in the <strong>Keep Awake</strong> category.</p>
+<ul>
+<li><strong>NVDA+Shift+K</strong>: turn Keep Awake on or off.
+</li><li>Report status (no key by default): tells you if Keep Awake is on, how much time is left, when the next key press is due and how many keys were sent.
+</li><li>Open settings (no key by default): opens the Keep Awake settings.
+</li></ul>
+<h2>Notes</h2>
+<ul>
+<li>Keep Awake never runs on secure screens such as the Windows sign-in screen or User Account Control prompts.
+</li><li>The key presses do not reach NVDA's own command handling, so NVDA does not speak them.
+</li><li>The key is sent even while you are typing. F15 does nothing in almost every program, so it is the safest choice. Shift or Control could briefly change a key you press at the same moment.
+</li><li>Keep Awake does not change your Windows power plan. It stops sending keys when you turn it off or close NVDA.
+</li><li>Your organisation's policy may still lock the computer after a fixed time, whatever activity there is.
+</li></ul>
+<h2>Changes</h2>
+<h3>1.0.0</h3>
+<ul>
+<li>First release.
+</li><li>Random wait between a minimum and maximum, a choice of keys, a time limit, and the NVDA+Shift+K command.
+</li><li>Key presses are sent with NVDA's own KeyboardInputGesture.send(). No direct Windows API calls.
+</li><li>Works with 32-bit and 64-bit NVDA, from version 2024.1.
+</li></ul>
+</body>
+</html>
